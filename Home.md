@@ -1,0 +1,1 @@
+**SFML instalation in CodeBlocks**: https://www.youtube.com/watch?v=fcZFaiGFIMA
